@@ -1,0 +1,30 @@
+# Keep local transaction reports and spreadsheets out of Git
+*.csv
+*.tsv
+*.xls
+*.xlsx
+*.xlsm
+*.json
+*.jsonl
+*.zip
+*.pdf
+*.db
+*.sqlite*
+data/
+exports/
+uploads/
+reports/
+transactions/
+
+# Local settings and build output
+.env*
+*.log
+*.pem
+*.key
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+node_modules/
+dist/
+public/
